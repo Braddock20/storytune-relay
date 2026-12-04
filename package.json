@@ -1,0 +1,13 @@
+{
+  "name": "storytune-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serves YouTube Music audio from a Render address for the Insta story composer",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
